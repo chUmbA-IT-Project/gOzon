@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Профиль — gOzon</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/account.js" defer></script>
+</head>
+<body>
+  <header class="header"><a class="logo" href="/">g<span>Ozon</span></a><a href="/">Магазин</a><a href="/auth">Вход и регистрация</a></header>
+  <main class="account-page">
+    <section class="panel">
+      <p class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</p>
+      <h1>Ваш профиль</h1>
+      <p id="guest" hidden>Вы не вошли в аккаунт. <a href="/auth">Войти или зарегистрироваться</a></p>
+      <div id="account" hidden>
+        <div class="account-info"><img id="avatar" alt="Фото профиля" hidden><div><span class="muted">Вы вошли как</span><strong id="username"></strong></div></div>
+        <form id="avatar-form">
+          <label>Фото профиля (PNG, JPEG, GIF до 2 МиБ)<input id="avatar-file" type="file" accept="image/png,image/jpeg,image/gif" required></label>
+          <div class="actions"><button>Загрузить фото</button><button type="button" id="logout" class="secondary">Выйти</button></div>
+        </form>
+      </div>
+      <p id="account-message" class="feedback" role="status">Загрузка профиля…</p>
+    </section>
+  </main>
+  <footer>gOzon · Учебный проект, не связанный с Ozon</footer>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вход и регистрация — gOzon</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/account.js" defer></script>
+</head>
+<body>
+  <header class="header"><a class="logo" href="/">g<span>Ozon</span></a><a href="/">Магазин</a><a href="/profile">Профиль</a></header>
+  <main class="account-page">
+    <section class="panel">
+      <p class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</p>
+      <h1>Вход и регистрация</h1>
+      <p class="muted">Создайте аккаунт или войдите, чтобы совершать учебные покупки.</p>
+      <form id="auth-form">
+        <label>Логин<input name="login" required minlength="3" maxlength="50" autocomplete="username"></label>
+        <label>Пароль<input name="password" type="password" required minlength="4" maxlength="200" autocomplete="current-password"></label>
+        <div class="actions"><button type="submit" name="action" value="login">Войти</button><button type="submit" name="action" value="register" class="secondary">Регистрация</button></div>
+      </form>
+      <p id="account-message" class="feedback" role="status"></p>
+    </section>
+  </main>
+  <footer>gOzon · Учебный проект, не связанный с Ozon</footer>
+</body>
+</html>

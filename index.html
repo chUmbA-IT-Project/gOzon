@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gOzon — учебный магазин</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="/">g<span>Ozon</span></a>
+    <input id="search" type="search" placeholder="Искать товары" aria-label="Поиск товаров">
+    <a href="/profile">Профиль</a><a id="login-link" href="/auth" hidden>Войти</a><button id="logout-button" class="header-logout" type="button" hidden>Выйти</button><a href="#support">Поддержка</a>
+  </header>
+  <main>
+    <section class="hero"><div><p>УЧЕБНЫЙ МАРКЕТПЛЕЙС</p><h1>Покупки для хорошего дня</h1><p>Выбирайте товары и изучайте, как работает интернет-магазин.</p><a class="hero-button" href="#catalog">Смотреть каталог →</a></div><div class="hero-icon">🛍️</div></section>
+    <p class="notice">Демонстрационный проект: товары не отправляются, оплата не производится.</p>
+    <section id="catalog"><div class="section-heading"><div><p class="eyebrow">ВЫБИРАЙТЕ ДЛЯ СЕБЯ</p><h2>Популярные товары</h2></div><span id="product-count"></span></div><div id="products" class="products"></div></section>
+    <div class="columns">
+      <section class="panel"><p class="eyebrow">АНАЛИТИКА</p><h2>График продаж</h2><p class="muted">Выручка за последние 7 дней, ₽. Обновляется каждые 30 секунд.</p><div id="chart" class="chart" aria-label="Выручка по дням"></div><p class="muted small">Начальные продажи — демонстрационные. Покупки на сайте также добавляются в график.</p><p id="chart-status" class="small"></p></section>
+    </div>
+    <section id="support" class="panel support"><p class="eyebrow">МЫ НА СВЯЗИ</p><h2>Поддержка</h2><p class="muted">Учебный бот с заранее заданными ответами, не искусственный интеллект. Спросите о профиле, товарах, покупке, доставке или графике продаж.</p><div id="messages" class="messages" aria-live="polite"><div class="bot-message">Здравствуйте! Чем помочь?</div></div><form id="chat-form" class="chat-form"><input id="chat-input" required maxlength="1000" placeholder="Напишите сообщение…" aria-label="Сообщение"><button>Отправить</button></form><p id="chat-status" class="small muted">Подключение…</p></section>
+  </main>
+  <footer>gOzon · Учебный проект, не связанный с Ozon</footer>
+</body>
+</html>
